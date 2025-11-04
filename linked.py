@@ -1,5 +1,3 @@
-# MyLinkedList.py
-
 class Node:
     def __init__(self, data):
         self.data = data    
@@ -103,3 +101,4 @@ if __name__ == "__main__":
             print("Saliendo del programa...")
         else:
             print("Opción no reconocida. Intenta de nuevo.")
+
